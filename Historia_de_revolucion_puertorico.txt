@@ -1,0 +1,137 @@
+
+
+
+<!DOCTYPE html>
+
+<!-- Christopher Miguel Ramirez -->
+<!-- WebDev -->
+
+<html>
+
+<head>
+<title> La Historia de la Revuelta y Resistencia en Puerto Rico </title>
+<meta name="author" content="Christopher Miguel Ramirez">
+<meta charset = "UTF-8">
+<meta name="description" content="La historia de Puerto Rico, y la lucha de su pueblo para liberarse 
+de sus opresores de manera violenta, cultura, y eventos modernas.">
+<meta name="keywords" content="Puerto Rico, opresores, revuelta, revolución, cultura, violencia, violenta, violento, resistencia">
+
+<style>
+
+.center {text-align: center;}
+
+a {
+  color: #990202;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #de1616;      
+  text-decoration: underline double 5px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+</style>
+</head>
+<body>
+
+
+<div class="center">
+<h2><i>La Historia de la Revuelta y Resistencia en Puerto Rico</i></h2>
+</div>
+<br>
+
+<p><b>Re·vo·lu·ción</b>ˌ [reβoluˈsjon]ˌ <i>sustantivo</i>
+
+<br>
+
+1. Acción y efecto de revolucionar un Estado, sociedad o situación 
+política mediante un cambio radical y, a menudo, <i>violento</i>.
+
+<br><br>
+
+2. Cambio profundo y repentino en el orden social, 
+económico o <i>cultural</i> de una comunidad o nación.</p>
+<br>
+<!--TAINO CALLING SONG - TAINO FUN HOUSE. INSERT MP3 HERE.-->
+
+
+
+<!--Navigation Menu, woooooo-->
+
+<div class="center"><h2>ÍNDICE</h2>
+ <nav>
+
+    <a href="#violent">RESISTENCIA VIOLENTA</a>
+<br><br><br>
+    <a href="#culture">RESISTENCIA CULTURAL</a>
+<br><br><br>
+    <a href="#modern era">RESISTENCIA EN LA ERA MODERNA (1950 - 2025)</a>
+   
+  </nav></div>
+<br><br>
+
+<br>
+
+
+<div class="center"><img src="images/statue_of_libby_pr_flag.webp" alt="El Comité de Nueva York para Liberar a los Cinco Nacionalistas Puertorriqueños realiza un acto de solidaridad. October 25,1977" style="width:250px;height:450px;">
+<br><a href=https://carlitoboricua.blog/2024/10/17/remember-the-october-251977-puerto-rican-takeover-of-the-statue-of-liberty/" >El Comité de Nueva York para Liberar a los Cinco Nacionalistas Puertorriqueños<br> realiza un acto de solidaridad. <br> October 25,1977</a></div>
+
+<br><br><br>
+
+
+
+
+
+<br><br><br><br><br><br>
+
+
+
+ <section id="violent">
+<div class="center"><h2>RESISTENCIA VIOLENTA</h2></div>
+
+<details>
+<summary>Revuelta de los Taínos - 1511</summary>
+<p>Agueybana II's uprising. 5 W's & how?
+</details>
+
+<details>
+<summary>placeholder text</summary>
+<p></p>
+</details>
+
+
+
+<section id="culture">
+<div class="center"><h2>RESISTENCIA CULTURAL</h2></div>
+
+<details>
+<summary>placeholder text</summary>
+<p></p>
+</details>
+
+<details>
+<summary>placeholder text</summary>
+<p></p>
+</details>
+
+
+
+<section id="modern era">
+<div class="center"><h2>RESISTENCIA EN LA ERA MODERNA</h2></div>
+
+<details>
+<summary>placeholder text</summary>
+<p></p>
+</details>
+
+<details>
+<summary>placeholder text</summary>
+<p></p>
+</details>
+
+
+</body>
+</html>
